@@ -86,6 +86,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0118-pascals-triangle](https://github.com/abhiragini-k/dsa/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhiragini-k/dsa/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhiragini-k/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0137-single-number-ii](https://github.com/abhiragini-k/dsa/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/abhiragini-k/dsa/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhiragini-k/dsa/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/abhiragini-k/dsa/tree/master/0204-count-primes) |
@@ -272,6 +273,7 @@ Tracking my dsa journey and motivate myself to be consistent
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/abhiragini-k/dsa/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/abhiragini-k/dsa/tree/master/0268-missing-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/abhiragini-k/dsa/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Counting Sort

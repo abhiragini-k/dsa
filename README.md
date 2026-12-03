@@ -97,6 +97,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0283-move-zeroes](https://github.com/abhiragini-k/dsa/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/abhiragini-k/dsa/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/abhiragini-k/dsa/tree/master/0486-predict-the-winner) |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhiragini-k/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhiragini-k/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/abhiragini-k/dsa/tree/master/0704-binary-search) |
@@ -114,6 +115,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhiragini-k/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/abhiragini-k/dsa/tree/master/0268-missing-number) |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhiragini-k/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/abhiragini-k/dsa/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/abhiragini-k/dsa/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -141,6 +143,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0053-maximum-subarray](https://github.com/abhiragini-k/dsa/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/abhiragini-k/dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/abhiragini-k/dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -303,4 +306,24 @@ Tracking my dsa journey and motivate myself to be consistent
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/abhiragini-k/dsa/tree/master/0075-sort-colors) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/abhiragini-k/dsa/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->

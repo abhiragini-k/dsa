@@ -29,6 +29,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0118-pascals-triangle](https://github.com/abhiragini-k/dsa/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhiragini-k/dsa/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhiragini-k/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/abhiragini-k/dsa/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/abhiragini-k/dsa/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/abhiragini-k/dsa/tree/master/0509-fibonacci-number) |
 | [1406-stone-game-iii](https://github.com/abhiragini-k/dsa/tree/master/1406-stone-game-iii) |
@@ -87,6 +88,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0119-pascals-triangle-ii](https://github.com/abhiragini-k/dsa/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhiragini-k/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/abhiragini-k/dsa/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/abhiragini-k/dsa/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/abhiragini-k/dsa/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhiragini-k/dsa/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/abhiragini-k/dsa/tree/master/0204-count-primes) |

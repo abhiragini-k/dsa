@@ -19,7 +19,7 @@ public:
                 high=mid-1;
             }else low=mid+1;
         }
-        if(lb==-1||nums[lb]!=target||ub==-1) return {-1,-1};
+        if(lb==-1||nums[lb]!=target) return {-1,-1};
         return {lb,ub-1};
     }
 };

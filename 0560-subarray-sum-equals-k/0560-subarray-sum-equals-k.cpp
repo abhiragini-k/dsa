@@ -1,17 +1,16 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        //prefix sum + hashing
+        int count=0;
         int presum=0;
-        int cnt=0;
         unordered_map<int,int> mpp;
         mpp[0]=1;
         for(int i=0;i<nums.size();i++){
             presum+=nums[i];
-            int remove=presum-k;
-            cnt+=mpp[remove];
+            int rem = presum-k;
+            if(mpp.find(rem)!=mpp.end()) count+=mpp[rem];
             mpp[presum]++;
         }
-        return cnt;
+        return count;
     }
 };

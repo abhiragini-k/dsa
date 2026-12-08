@@ -5,7 +5,12 @@ public:
         int low=0,high=nums.size()-1;
         while(low<=high){
             int mid=low+(high-low)/2;
-            
+
+            //optimization
+            if(nums[low]<=nums[high]){
+                ans=min(ans,nums[low]);
+                break;
+            }
             
             //left is sorted , ie its sorted till mid thats why we adding mid in this only
             if(nums[low]<=nums[mid]){

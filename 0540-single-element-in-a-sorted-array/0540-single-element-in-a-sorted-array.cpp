@@ -1,10 +1,10 @@
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        int xoring=0;
+        int xorring=0;
         for(int i=0;i<nums.size();i++){
-            xoring^=nums[i];
+            xorring^=nums[i];
         }
-        return xoring;
+        return xorring;
     }
 };

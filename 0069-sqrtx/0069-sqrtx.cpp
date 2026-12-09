@@ -1,12 +1,12 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        long long ans=0;
-        for(int i=0;i<=x;i++){
-            long long mul=long(i)*long(i);
-            if(mul<=x) ans=i;
-            else break;
+        int low=0,high=x;
+        while(low<=high){
+            long long  mid=low+(high-low)/2;
+            if(mid*mid>x) high=mid-1;
+            else low=mid+1;
         }
-        return ans;
+        return high;
     }
 };

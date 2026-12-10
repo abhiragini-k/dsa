@@ -19,7 +19,6 @@ public:
     }
 
     int smallestDivisor(vector<int>& nums, int threshold) {
-        sort(nums.begin(),nums.end());
         int low=1, high=findmax(nums);
         while(low<=high){
             int mid=low+(high-low)/2;

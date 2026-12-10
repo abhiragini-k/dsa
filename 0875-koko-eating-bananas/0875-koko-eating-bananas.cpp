@@ -4,7 +4,7 @@ public:
     long long sumofd(vector<int>& piles,int mid){
         long long ans=0;
         for(int i=0;i<piles.size();i++){
-            ans+=ceil(double(piles[i])/mid);
+            ans+=(piles[i]+mid-1)/mid;
         }
         return ans;
     }

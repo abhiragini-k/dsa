@@ -16,7 +16,7 @@ public:
     }
 
     int minDays(vector<int>& bloomDay, int m, int k) {
-        long long prod=double(m)*double(k);
+        long long prod=m*1LL*k*1LL;
         if(bloomDay.size()<prod) return -1;
         int low=*min_element(bloomDay.begin(),bloomDay.end());
         int high=*max_element(bloomDay.begin(),bloomDay.end());

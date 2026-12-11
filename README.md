@@ -77,6 +77,7 @@ Tracking my dsa journey and motivate myself to be consistent
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/abhiragini-k/dsa/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/abhiragini-k/dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/abhiragini-k/dsa/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/abhiragini-k/dsa/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/abhiragini-k/dsa/tree/master/0018-4sum) |
@@ -133,6 +134,7 @@ Tracking my dsa journey and motivate myself to be consistent
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/abhiragini-k/dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/abhiragini-k/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhiragini-k/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abhiragini-k/dsa/tree/master/0035-search-insert-position) |
@@ -173,6 +175,7 @@ Tracking my dsa journey and motivate myself to be consistent
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/abhiragini-k/dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/abhiragini-k/dsa/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/abhiragini-k/dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/abhiragini-k/dsa/tree/master/0215-kth-largest-element-in-an-array) |

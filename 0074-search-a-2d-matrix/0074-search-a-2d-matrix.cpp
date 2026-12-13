@@ -17,7 +17,6 @@ public:
     }
 
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        bool found=false;
         int low=0,high=matrix.size()-1;
         while(low<=high){
             int mid=low+(high-low)/2;

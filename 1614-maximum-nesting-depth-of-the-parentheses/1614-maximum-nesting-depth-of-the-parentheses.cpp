@@ -8,7 +8,6 @@ public:
                 count++;
                 maxcount=max(maxcount,count);
             }else if(ch==')') count--;
-            else continue;
         }
         return maxcount;
     }

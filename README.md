@@ -56,6 +56,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0451-sort-characters-by-frequency](https://github.com/abhiragini-k/dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/abhiragini-k/dsa/tree/master/0520-detect-capital) |
 | [0796-rotate-string](https://github.com/abhiragini-k/dsa/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/abhiragini-k/dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/abhiragini-k/dsa/tree/master/1903-largest-odd-number-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/abhiragini-k/dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abhiragini-k/dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -64,6 +65,7 @@ Tracking my dsa journey and motivate myself to be consistent
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhiragini-k/dsa/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/abhiragini-k/dsa/tree/master/1021-remove-outermost-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/abhiragini-k/dsa/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -337,6 +339,7 @@ Tracking my dsa journey and motivate myself to be consistent
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhiragini-k/dsa/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/abhiragini-k/dsa/tree/master/1021-remove-outermost-parentheses) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |

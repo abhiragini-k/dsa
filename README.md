@@ -9,6 +9,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0009-palindrome-number](https://github.com/abhiragini-k/dsa/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/abhiragini-k/dsa/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/abhiragini-k/dsa/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/abhiragini-k/dsa/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/abhiragini-k/dsa/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/abhiragini-k/dsa/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/abhiragini-k/dsa/tree/master/0070-climbing-stairs) |
@@ -185,6 +186,7 @@ Tracking my dsa journey and motivate myself to be consistent
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/abhiragini-k/dsa/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/abhiragini-k/dsa/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/abhiragini-k/dsa/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer

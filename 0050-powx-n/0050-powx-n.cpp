@@ -1,21 +1,22 @@
 class Solution {
 public:
+    double calculatepow(double x, long long n) {
+        if(n == 0) return 1.0;
 
-    double calculatepow(double x, int n, double ans){
-        if(n==0) return ans;
+        double half = calculatepow(x, n / 2);
 
-        if(n>0){
-            if(n%2==0) return calculatepow(x*x,n/2,ans);
-            else return calculatepow(x*x,n/2,ans*x);
-        }
-        else{
-            if(n%2==0) return calculatepow(x*x,n/2,ans);
-            else return calculatepow(x*x,n/2,ans*(1/x));
-        }
+        if(n % 2 == 0)
+            return half * half;
+
+        return half * half * x;
     }
 
     double myPow(double x, int n) {
-        double ans=1;
-         return calculatepow(x,n,ans);
+        long long exp = n;
+
+        if(exp < 0)
+            return 1.0 / calculatepow(x, -exp);
+
+        return calculatepow(x, exp);
     }
 };

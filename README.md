@@ -82,6 +82,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [1929-concatenation-of-array](https://github.com/abhiragini-k/dsa/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhiragini-k/dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/abhiragini-k/dsa/tree/master/2390-removing-stars-from-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/abhiragini-k/dsa/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -143,6 +144,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhiragini-k/dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/abhiragini-k/dsa/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3731-find-missing-elements](https://github.com/abhiragini-k/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhiragini-k/dsa/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -218,6 +220,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [1838-frequency-of-the-most-frequent-element](https://github.com/abhiragini-k/dsa/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abhiragini-k/dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/abhiragini-k/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhiragini-k/dsa/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -248,6 +251,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abhiragini-k/dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/abhiragini-k/dsa/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3731-find-missing-elements](https://github.com/abhiragini-k/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/abhiragini-k/dsa/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |

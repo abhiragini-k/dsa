@@ -24,6 +24,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [1406-stone-game-iii](https://github.com/abhiragini-k/dsa/tree/master/1406-stone-game-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/abhiragini-k/dsa/tree/master/1903-largest-odd-number-in-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abhiragini-k/dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3894-traffic-signal-color](https://github.com/abhiragini-k/dsa/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -67,6 +68,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [2390-removing-stars-from-a-string](https://github.com/abhiragini-k/dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abhiragini-k/dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/abhiragini-k/dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3894-traffic-signal-color](https://github.com/abhiragini-k/dsa/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -83,6 +85,7 @@ Tracking my dsa journey and motivate myself to be consistent
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhiragini-k/dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/abhiragini-k/dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/abhiragini-k/dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/abhiragini-k/dsa/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |

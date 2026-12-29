@@ -415,4 +415,8 @@ Tracking my dsa journey and motivate myself to be consistent
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/abhiragini-k/dsa/tree/master/0005-longest-palindromic-substring) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/abhiragini-k/dsa/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->

@@ -423,4 +423,5 @@ Tracking my dsa journey and motivate myself to be consistent
 | [0002-add-two-numbers](https://github.com/abhiragini-k/dsa/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/abhiragini-k/dsa/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/abhiragini-k/dsa/tree/master/0237-delete-node-in-a-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/abhiragini-k/dsa/tree/master/0328-odd-even-linked-list) |
 <!---LeetCode Topics End-->
